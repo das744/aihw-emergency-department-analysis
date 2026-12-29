@@ -1,0 +1,6 @@
+gemini_key
+gemini_key.txt
+.env
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/

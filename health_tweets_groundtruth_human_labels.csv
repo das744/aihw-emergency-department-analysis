@@ -1,0 +1,51 @@
+tweet_id,created_at,state,tweet_text,sentiment_ground_truth,topic_ground_truth,label_notes,suggested_sentiment,suggested_label_reason
+1001,2026-02-03,NSW,"Wow, emergency really rolling out the red carpet, 90 minutes and counting. Amazing.",negative,,,negative,Sarcastic criticism of a long wait.
+1010,2026-04-12,VIC,Grateful for the volunteers helping people find their way around emergency today.,positive,,,positive,Expresses gratitude toward volunteers.
+1012,2026-03-20,NSW,The new short stay unit at emergency at our hospital is a game changer for families. Well designed space.,positive,,,positive,Praises the new short-stay unit and its design.
+1019,2025-09-17,WA,From arrival to discharge in under two hours at emergency at our hospital. Credit where due.,positive,,,positive,Reports a short visit and gives credit to the hospital.
+1031,2026-06-10,QLD,Ambulances ramped outside emergency again this morning. 3 hours to offload. Something has to change.,negative,,,negative,Complains about ambulance offload delays and calls for change.
+1034,2026-06-14,SA,Nurse practitioner at the base hospital emergency department explained everything clearly. Felt genuinely looked after.,positive,,,positive,Praises clear explanations and feeling cared for.
+1040,2026-06-30,WA,"the base hospital emergency department recruiting registered nurses for the winter surge roster, applications close Friday.",neutral,,,neutral,A factual recruitment announcement.
+1056,2025-12-03,QLD,Median time to treatment stats for our state published this morning. Link in bio.,neutral,,,neutral,A factual announcement about published statistics.
+1064,2026-01-20,SA,Grateful for the volunteers helping people find their way around the children’s hospital ED today.,positive,,,positive,Expresses gratitude toward volunteers.
+1071,2025-11-17,VIC,The waiting room at our regional ED has 20 seats and 60 people. People sitting on the floor.,negative,,,negative,Describes overcrowding and people sitting on the floor.
+1074,2026-06-07,VIC,Third time this month the base hospital emergency department has been on bypass because of staff shortages.,negative,,,negative,Reports repeated bypass due to staff shortages.
+1077,2025-08-11,NSW,Nurse practitioner at the local ED explained everything clearly. Felt genuinely looked after.,positive,,,positive,Praises clear explanations and feeling cared for.
+1078,2025-10-24,TAS,"ED short stay unit admission criteria updated, see the revised clinical pathway document.",neutral,,,neutral,A factual update about admission criteria.
+1091,2026-04-07,VIC,"the base hospital emergency department still using paper forms at intake in 2026, queue out the door.",negative,,,negative,Criticises paper-based intake and a long queue.
+1094,2026-05-01,NSW,Waited 90 minutes at emergency at our hospital with a broken wrist. Left without being seen.,negative,,,negative,Reports a long wait and leaving without being seen.
+1105,2025-07-22,QLD,Presentation numbers at the children’s hospital ED up on last winter according to the annual report.,neutral,,,neutral,A factual report about presentation numbers.
+1118,2026-04-09,VIC,Waited 3 hours but the doctor who finally saw dad was thorough and kind.,positive,,,positive,Praises the doctor's thorough and kind care despite the wait.
+1156,2025-10-19,WA,Nurse practitioner at emergency at our hospital explained everything clearly. Felt genuinely looked after.,positive,,,positive,Praises clear explanations and feeling cared for.
+1173,2026-04-09,NSW,"our regional ED recruiting registered nurses for the winter surge roster, applications close Friday.",neutral,,,neutral,A factual recruitment announcement.
+1174,2025-07-24,VIC,Grateful for the volunteers helping people find their way around the children’s hospital ED today.,positive,,,positive,Expresses gratitude toward volunteers.
+1181,2026-04-08,NSW,Spent 2 hours in our regional ED tonight with my son before anyone could see us. This is not okay.,negative,,,negative,Complains about a long wait for a child and says it is not acceptable.
+1186,2026-06-23,VIC,"Staff at the children’s hospital ED were wonderful, shame about the six hours wait though.",negative,,,negative,"The six-hour wait is the main complaint, despite praise for staff."
+1204,2026-04-25,VIC,Presentation numbers at emergency at our hospital up on last winter according to the annual report.,neutral,,,neutral,A factual report about presentation numbers.
+1221,2025-08-21,VIC,Huge thanks to the triage team at emergency last night. Professional and kind under pressure.,positive,,,positive,Praises the triage team's professionalism and kindness.
+1262,2025-07-31,NSW,Presentation numbers at the local ED up on last winter according to the annual report.,neutral,,,neutral,A factual report about presentation numbers.
+1269,2025-07-05,WA,Presentation numbers at the children’s hospital ED up on last winter according to the annual report.,neutral,,,neutral,A factual report about presentation numbers.
+1278,2025-07-23,VIC,Reminder that emergency has a dedicated fast-track stream for triage category 4 and 5 presentations.,neutral,,,neutral,A factual reminder about the fast-track service.
+1282,2025-10-11,WA,"Community info session on when to use urgent care vs emergency, Thursday 6pm at the library.",neutral,,,neutral,A factual community information announcement.
+1299,2025-09-09,QLD,Grateful for the volunteers helping people find their way around emergency today.,positive,,,positive,Expresses gratitude toward volunteers.
+1302,2026-03-25,QLD,Presentation numbers at our regional ED up on last winter according to the annual report.,neutral,,,neutral,A factual report about presentation numbers.
+1303,2026-02-23,QLD,The waiting room at our regional ED has 20 seats and 60 people. People sitting on the floor.,negative,,,negative,Describes overcrowding and people sitting on the floor.
+1322,2025-12-10,QLD,"Honestly not unhappy with the care at our regional ED today, seen quicker than expected.",positive,,,positive,Uses a negated phrase but overall says the care was acceptable and quicker than expected.
+1324,2025-11-03,NSW,all night in the waiting room at the base hospital emergency department and still counting. The system is broken.,negative,,,negative,Complains about an extremely long wait and a broken system.
+1333,2025-09-03,NSW,Spent 2 hours in the base hospital emergency department tonight with my son before anyone could see us. This is not okay.,negative,,,negative,Complains about a long wait for a child and says it is not acceptable.
+1359,2025-07-05,SA,Telehealth follow-up after our the children’s hospital ED visit saved us a second trip. More of this please.,positive,,,positive,Praises telehealth follow-up for avoiding another trip.
+1376,2026-02-24,NSW,Quarterly ED presentation figures released today show seasonal patterns holding steady.,neutral,,,neutral,A factual update about quarterly presentation figures.
+1378,2026-02-17,NSW,"Took mum to our regional ED, told the wait is 90 minutes. She is 84. How is this acceptable?",negative,,,negative,Criticises the long wait for an elderly patient.
+1381,2026-01-16,WA,No working water fountain and one toilet for the entire the children’s hospital ED waiting area. Grim.,negative,,,negative,Complains about poor waiting-area facilities.
+1392,2026-06-03,VIC,Grateful for the volunteers helping people find their way around the children’s hospital ED today.,positive,,,positive,Expresses gratitude toward volunteers.
+1395,2025-10-27,VIC,Triage category 2 presentation volumes at emergency trending above the five-year mean this quarter.,neutral,,,neutral,A factual statement about triage category 2 volumes.
+1400,2025-09-29,TAS,Triage category 2 presentation volumes at emergency at our hospital trending above the five-year mean this quarter.,neutral,,,neutral,A factual statement about triage category 2 volumes.
+1415,2025-09-30,VIC,"Took mum to the base hospital emergency department, told the wait is 2 hours. She is 84. How is this acceptable?",negative,,,negative,Criticises the long wait for an elderly patient.
+1424,2025-08-16,QLD,Grateful for the volunteers helping people find their way around emergency today.,positive,,,positive,Expresses gratitude toward volunteers.
+1431,2025-07-27,NSW,"Can’t fault the care at emergency, even if the waiting room is falling apart.",positive,,,positive,"Main message praises the care, while acknowledging poor facilities."
+1434,2026-04-06,WA,No working water fountain and one toilet for the entire the base hospital emergency department waiting area. Grim.,negative,,,negative,Complains about poor waiting-area facilities.
+1443,2025-11-18,NSW,Love paying $28 for parking to sit in the children’s hospital ED for 3 hours. Great value.,negative,,,negative,Uses sarcasm to criticise parking cost and the long wait.
+1460,2025-12-20,NSW,2 hours in the waiting room at emergency at our hospital and still counting. The system is broken.,negative,,,negative,Complains about a long wait and a broken system.
+1466,2026-02-26,NSW,"our regional ED has moved to a new triage intake process from Monday, per the health department update.",neutral,,,neutral,A factual announcement about a new triage intake process.
+1472,2025-09-17,NSW,No parking anywhere near the local ED unless you can pay $28. People skip care over this.,negative,,,negative,Criticises parking costs and their impact on access to care.
+1475,2026-05-02,SA,"the children’s hospital ED has moved to a new triage intake process from Monday, per the health department update.",neutral,,,neutral,A factual announcement about a new triage intake process.
